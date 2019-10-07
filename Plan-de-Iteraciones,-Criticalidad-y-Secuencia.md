@@ -1,0 +1,1 @@
+![alt text](https://github.com/AdrChacon/TextFinder/blob/master/Wiki/Plan%20de%20iteraciones.png "Plan de Iteraciones")
