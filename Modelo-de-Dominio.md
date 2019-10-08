@@ -1,1 +1,1 @@
-.
+![alt-text](https://github.com/AdrChacon/TextFinder/blob/master/Wiki/DominioModelo.png "Modelo de Dominio (v1)")
