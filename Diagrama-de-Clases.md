@@ -1,1 +1,1 @@
-.
+![alt text](https://github.com/AdrChacon/TextFinder/blob/master/Wiki/DiagramaClases.png "Diagrama de Clases (v1)")
