@@ -1,1 +1,1 @@
-.
+La aplicacion Text Finder es una biblioteca digital de archivos, para la cual es necesaria la capacidad de almacenarlos y acceder a estos de una manera agil y rapida, la cual se da atravez del arbol, por otro lado en necesario metodos de ordenamiento para tener un control con los archivos que dispone dicha biblioteca, entre otros algoritmos y estructras que a nivel interno permiten dejar una interfaz limpia y amigable con el usuario y/o cliente para la utilizacion de la misma
